@@ -27,6 +27,7 @@ app.get('/webhook', (req, res) => {
 app.post('/webhook', async (req, res) => {
   try {
     const { entry } = req.body;
+      console.log('Webhook  request received');
     if (!entry) return res.sendStatus(200);
 
     const changes = entry[0]?.changes;
